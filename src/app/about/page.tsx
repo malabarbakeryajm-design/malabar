@@ -92,6 +92,21 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Social Responsibility */}
+      <section className="py-16 md:py-24 bg-brand-cream border-y border-brand-text/10">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <p className="text-xs tracking-[0.2em] uppercase text-brand-gold font-semibold mb-4">
+            Social Responsibility
+          </p>
+          <h2 className="font-serif text-3xl md:text-4xl text-brand-dark mb-6">
+            Giving Back to Society
+          </h2>
+          <p className="text-brand-text/80 text-lg md:text-xl font-light leading-relaxed">
+            We are committed to giving back to society by dedicating 5% of our annual income to various charitable causes and community welfare initiatives, helping create a positive and meaningful impact in the lives of those in need.
+          </p>
+        </div>
+      </section>
+
       {/* Why Malabar Bakery */}
       <section className="py-20 md:py-32 bg-brand-dark text-brand-cream">
         <div className="max-w-7xl mx-auto px-6">
