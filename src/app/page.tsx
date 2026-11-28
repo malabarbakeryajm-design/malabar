@@ -40,8 +40,8 @@ export default function Home() {
               {/* Need to provide image later, use a colored placeholder for now if no image is present */}
               <div className="w-full h-full bg-brand-secondary/20 flex items-center justify-center relative overflow-hidden">
                 <Image
-                  src="/images/hero.webp" // Using hero as a placeholder for the story image
-                  alt="Baking process"
+                  src="/images/home-story.webp"
+                  alt="Malabar Bakery fresh bread racks"
                   fill
                   className="object-cover"
                 />
