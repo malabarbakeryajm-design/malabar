@@ -63,7 +63,7 @@ export default function Header() {
     { name: "Contact", href: "/contact" },
   ];
 
-  const isVisible = isHome ? isScrolledPastHero : true;
+  const isVisible = true;
 
   return (
     <>
