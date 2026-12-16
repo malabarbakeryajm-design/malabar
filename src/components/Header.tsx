@@ -131,7 +131,7 @@ export default function Header() {
 
           {/* Mobile Menu Toggle */}
           <button 
-            className="lg:hidden p-2 text-brand-offwhite"
+            className="lg:hidden p-2 text-brand-dark hover:text-brand-gold transition-colors"
             onClick={() => setIsMobileMenuOpen(true)}
             aria-label="Open menu"
           >
