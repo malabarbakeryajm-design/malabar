@@ -23,6 +23,8 @@ export default function Hero() {
     return () => clearInterval(timer);
   }, []);
 
+  const currentIndex = activeIndex % DESKTOP_IMAGES.length;
+
   return (
     <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-[#1A110E]">
       {/* Mobile Portrait Hero Slideshow */}
@@ -31,7 +33,7 @@ export default function Hero() {
           <div
             key={img.src}
             className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              activeIndex === idx ? "opacity-100" : "opacity-0"
+              currentIndex === idx ? "opacity-100" : "opacity-0"
             }`}
           >
             <Image
@@ -53,7 +55,7 @@ export default function Hero() {
           <div
             key={img.src}
             className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              activeIndex === idx ? "opacity-100" : "opacity-0"
+              currentIndex === idx ? "opacity-100" : "opacity-0"
             }`}
           >
             <Image
