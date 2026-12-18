@@ -69,33 +69,33 @@ export default function Header() {
     <>
       <div 
         className={`fixed left-1/2 -translate-x-1/2 w-[95%] lg:w-auto z-50 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          isVisible ? "top-6 opacity-100" : "-top-32 opacity-0 pointer-events-none"
+          isVisible ? "top-4 opacity-100" : "-top-32 opacity-0 pointer-events-none"
         }`}
       >
-        <header className="bg-gradient-to-r from-brand-dark/85 from-[15%] to-brand-cream/95 to-[30%] backdrop-blur-md shadow-lg rounded-full px-6 lg:px-6 h-[88px] flex items-center justify-between lg:gap-12 border border-brand-text/5">
-          <Link href="/" className="flex items-center pl-2 transition-transform hover:scale-105">
-            <div className="relative w-[140px] h-[70px]">
-              <Image src="/images/logo-transparent.webp" alt="Malabar Bakery Logo" fill className="object-contain" priority sizes="140px" />
+        <header className="bg-gradient-to-r from-brand-dark/85 from-[15%] to-brand-cream/95 to-[30%] backdrop-blur-md shadow-lg rounded-full px-5 lg:px-5 h-[64px] flex items-center justify-between lg:gap-8 border border-brand-text/5">
+          <Link href="/" className="flex items-center pl-1 transition-transform hover:scale-105">
+            <div className="relative w-[110px] h-[52px]">
+              <Image src="/images/logo-transparent.webp" alt="Malabar Bakery Logo" fill className="object-contain" priority sizes="110px" />
             </div>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-6 h-full">
+          <nav className="hidden lg:flex items-center gap-5 h-full">
             {navLinks.map((link) => {
               const isActive = pathname === link.href || (link.href !== "/" && pathname.startsWith(link.href));
               return (
                 <div key={link.name} className="relative group h-full flex items-center">
                   <Link 
                     href={link.href}
-                    className={`text-[11px] md:text-xs tracking-[0.15em] uppercase transition-colors flex items-center gap-1 h-full font-medium whitespace-nowrap relative py-1 ${
-                      isActive ? "text-brand-dark font-semibold" : "text-brand-text/75 hover:text-brand-dark"
+                    className={`text-[11px] tracking-[0.14em] uppercase transition-colors flex items-center gap-1 h-full whitespace-nowrap relative py-1 ${
+                      isActive ? "text-[#1A110E] font-bold" : "text-[#1A110E]/90 font-semibold hover:text-brand-gold"
                     }`}
                   >
                     <span>{link.name}</span>
                     {isActive && (
                       <motion.span 
                         layoutId="activeNavUnderline"
-                        className="absolute bottom-5 left-0 right-0 h-[2px] bg-brand-gold rounded-full"
+                        className="absolute bottom-3.5 left-0 right-0 h-[2px] bg-brand-gold rounded-full"
                         transition={{ type: "spring", stiffness: 380, damping: 30 }}
                       />
                     )}
@@ -123,7 +123,7 @@ export default function Header() {
             })}
             <Link 
               href="/business" 
-              className="ml-2 text-[11px] tracking-widest uppercase bg-brand-dark text-brand-offwhite rounded-full px-7 py-2.5 transition-colors hover:bg-brand-primary flex items-center gap-2 whitespace-nowrap"
+              className="ml-1 text-[11px] tracking-widest uppercase bg-brand-dark text-brand-offwhite rounded-full px-5 py-2 transition-colors hover:bg-brand-primary flex items-center gap-2 whitespace-nowrap"
             >
               Become a Partner
             </Link>
