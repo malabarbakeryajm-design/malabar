@@ -26,7 +26,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-[#1A110E] pt-[104px] md:pt-[116px]">
+    <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-[#1A110E]">
       {/* Mobile Portrait Hero Slideshow */}
       <div className="block md:hidden relative w-full h-full z-0">
         {MOBILE_IMAGES.map((img, idx) => (
@@ -42,7 +42,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-cover object-top"
+              className="object-cover object-center"
               sizes="100vw"
             />
           </div>
@@ -64,7 +64,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-cover object-top"
+              className="object-cover object-center"
               sizes="100vw"
             />
           </div>
