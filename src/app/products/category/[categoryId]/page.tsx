@@ -4,6 +4,18 @@ import { redirect } from "next/navigation";
 import { categories } from "@/data/categories";
 import { products } from "@/data/products";
 
+export async function generateMetadata({ params }: { params: Promise<{ categoryId: string }> }) {
+  const resolvedParams = await params;
+  const currentCategory = categories.find((c) => c.id === resolvedParams.categoryId);
+  if (!currentCategory) {
+    return { title: "Products" };
+  }
+  return {
+    title: `${currentCategory.name} | Malabar Bakery UAE`,
+    description: currentCategory.description || `Explore ${currentCategory.name} from Malabar Bakery LLC in the UAE.`,
+  };
+}
+
 export default async function CategoryPage({ params }: { params: Promise<{ categoryId: string }> }) {
   const resolvedParams = await params;
   if (resolvedParams.categoryId === "snacks") {
