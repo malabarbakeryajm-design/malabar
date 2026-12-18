@@ -42,7 +42,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-contain object-center"
+              className="object-cover object-top"
               sizes="100vw"
             />
           </div>
@@ -64,7 +64,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-contain object-center"
+              className="object-cover object-top"
               sizes="100vw"
             />
           </div>
