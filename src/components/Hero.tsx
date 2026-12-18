@@ -26,9 +26,9 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-brand-dark">
+    <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-[#1A110E] pt-[104px] md:pt-[116px]">
       {/* Mobile Portrait Hero Slideshow */}
-      <div className="block md:hidden absolute inset-0 z-0">
+      <div className="block md:hidden relative w-full h-full z-0">
         {MOBILE_IMAGES.map((img, idx) => (
           <div
             key={img.src}
@@ -42,7 +42,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-cover object-center"
+              className="object-contain object-center"
               sizes="100vw"
             />
           </div>
@@ -50,7 +50,7 @@ export default function Hero() {
       </div>
 
       {/* Desktop Landscape Hero Slideshow */}
-      <div className="hidden md:block absolute inset-0 z-0">
+      <div className="hidden md:block relative w-full h-full z-0">
         {DESKTOP_IMAGES.map((img, idx) => (
           <div
             key={img.src}
@@ -64,7 +64,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-cover object-center"
+              className="object-contain object-center"
               sizes="100vw"
             />
           </div>
