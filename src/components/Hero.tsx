@@ -28,11 +28,11 @@ export default function Hero() {
   return (
     <section className="relative w-full h-screen h-[100dvh] overflow-hidden bg-[#1A110E]">
       {/* Mobile Portrait Hero Slideshow */}
-      <div className="block md:hidden relative w-full h-full z-0">
+      <div className="block md:hidden relative w-full h-full pt-[88px] z-0">
         {MOBILE_IMAGES.map((img, idx) => (
           <div
             key={img.src}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+            className={`absolute inset-0 top-[88px] transition-opacity duration-1000 ease-in-out ${
               currentIndex === idx ? "opacity-100" : "opacity-0"
             }`}
           >
@@ -42,7 +42,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className="object-cover object-center"
+              className="object-contain object-center"
               sizes="100vw"
             />
           </div>
