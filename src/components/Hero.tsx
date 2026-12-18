@@ -5,13 +5,11 @@ import Image from "next/image";
 
 const DESKTOP_IMAGES = [
   { src: "/images/hero-desktop-1.webp", alt: "Malabar Bakery — Rooted in Tradition. Made for Generations." },
-  { src: "/images/hero-desktop-2.webp", alt: "Malabar Bakery LLC — Authentic Savouries & Breakfast" },
   { src: "/images/hero-desktop-3.webp", alt: "Malabar Bakery — Freshly Baked Bread" },
 ];
 
 const MOBILE_IMAGES = [
   { src: "/images/hero-mobile-1.webp", alt: "Malabar Bakery — Rooted in Tradition. Made for Generations." },
-  { src: "/images/hero-mobile-2.webp", alt: "Malabar Bakery LLC — Authentic Savouries & Breakfast" },
   { src: "/images/hero-mobile-3.webp", alt: "Malabar Bakery — Freshly Baked Bread" },
 ];
 
