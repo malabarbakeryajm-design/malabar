@@ -103,45 +103,27 @@ export default function Hero() {
         ))}
       </div>
 
-      {/* Animated Logo & Word-by-Word Editorial Text Overlays */}
+      {/* Animated Logo & Word-by-Word Editorial Text Overlay */}
       <AnimatePresence mode="wait">
         {currentIndex === 0 && (
           <motion.div
             key="slide-1-logo"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-            className="absolute inset-0 z-[3] flex flex-col items-center justify-center px-6 pointer-events-none"
+            initial={{ opacity: 0, scale: 0.88, y: 14 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96 }}
+            transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
           >
-            <motion.div
-              initial={{ opacity: 0, scale: 0.88, y: 14 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-              className="relative w-[220px] sm:w-[290px] md:w-[360px] aspect-[2/1] drop-shadow-[0_12px_32px_rgba(0,0,0,0.85)]"
-            >
+            <div className="relative w-[220px] h-[130px] sm:w-[300px] sm:h-[175px] md:w-[380px] md:h-[220px] drop-shadow-[0_10px_28px_rgba(0,0,0,0.85)]">
               <Image
                 src="/images/logo-transparent.webp"
-                alt="Malabar Bakery LLC"
+                alt="Malabar Bakery LLC — Taste. Tradition. Trust."
                 fill
                 priority
                 className="object-contain"
-                sizes="(max-width: 768px) 260px, 360px"
+                sizes="(max-width: 640px) 220px, (max-width: 768px) 300px, 380px"
               />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.35, ease: "easeOut" }}
-              className="flex items-center justify-center gap-3 md:gap-4 mt-2 md:mt-3 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
-            >
-              <span className="w-6 md:w-12 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
-              <span className="text-[10px] sm:text-xs md:text-sm tracking-[0.34em] uppercase text-[#F8F1E8] font-medium">
-                Taste &middot; Tradition &middot; Trust
-              </span>
-              <span className="w-6 md:w-12 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
-            </motion.div>
+            </div>
           </motion.div>
         )}
 
@@ -224,45 +206,27 @@ export default function Hero() {
         )}
       </AnimatePresence>
 
-      {/* Animated Logo & Word-by-Word Editorial Text Overlays */}
+      {/* Animated Logo & Word-by-Word Editorial Text Overlay */}
       <AnimatePresence mode="wait">
         {currentIndex === 0 && (
           <motion.div
             key="slide-1-logo"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-            className="absolute inset-0 z-[3] flex flex-col items-center justify-center px-6 pointer-events-none"
+            initial={{ opacity: 0, scale: 0.88, y: 14 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96 }}
+            transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
           >
-            <motion.div
-              initial={{ opacity: 0, scale: 0.88, y: 14 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-              className="relative w-[220px] sm:w-[290px] md:w-[360px] aspect-[2/1] drop-shadow-[0_12px_32px_rgba(0,0,0,0.85)]"
-            >
+            <div className="relative w-[220px] h-[130px] sm:w-[300px] sm:h-[175px] md:w-[380px] md:h-[220px] drop-shadow-[0_10px_28px_rgba(0,0,0,0.85)]">
               <Image
                 src="/images/logo-transparent.webp"
-                alt="Malabar Bakery LLC"
+                alt="Malabar Bakery LLC — Taste. Tradition. Trust."
                 fill
                 priority
                 className="object-contain"
-                sizes="(max-width: 768px) 260px, 360px"
+                sizes="(max-width: 640px) 220px, (max-width: 768px) 300px, 380px"
               />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.35, ease: "easeOut" }}
-              className="flex items-center justify-center gap-3 md:gap-4 mt-2 md:mt-3 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
-            >
-              <span className="w-6 md:w-12 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
-              <span className="text-[10px] sm:text-xs md:text-sm tracking-[0.34em] uppercase text-[#F8F1E8] font-medium">
-                Taste &middot; Tradition &middot; Trust
-              </span>
-              <span className="w-6 md:w-12 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
-            </motion.div>
+            </div>
           </motion.div>
         )}
 
