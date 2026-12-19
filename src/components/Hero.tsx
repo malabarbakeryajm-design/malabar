@@ -74,7 +74,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className={`${idx === 0 ? "object-contain" : "object-cover"} object-center`}
+              className="object-cover object-center"
               sizes="100vw"
             />
           </div>
@@ -96,7 +96,7 @@ export default function Hero() {
               fill
               priority
               loading="eager"
-              className={`${idx === 0 ? "object-contain" : "object-cover"} object-center`}
+              className="object-cover object-center"
               sizes="100vw"
             />
           </div>
