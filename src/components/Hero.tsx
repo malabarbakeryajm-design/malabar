@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import { motion, AnimatePresence } from "framer-motion";
 
 const DESKTOP_IMAGES = [
   { src: "/images/hero-desktop-1.webp", alt: "Malabar Bakery LLC — Taste. Tradition. Trust." },
@@ -72,6 +73,54 @@ export default function Hero() {
           </div>
         ))}
       </div>
+
+      {/* Animated Editorial Text Overlay on Second Slide */}
+      <AnimatePresence>
+        {currentIndex === 1 && (
+          <motion.div
+            key="slide-2-text"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
+          >
+            <div className="text-center max-w-3xl mx-auto px-6 py-8 rounded-2xl bg-[#1A110E]/45 backdrop-blur-[2px]">
+              <motion.div
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.15 }}
+                className="flex items-center justify-center gap-3 md:gap-4 mb-3 md:mb-4"
+              >
+                <span className="w-8 md:w-12 h-[1px] bg-[#D49A35]" />
+                <span className="text-[10px] md:text-xs tracking-[0.26em] uppercase text-[#EAD8C5] font-medium">
+                  Every Day We Bake
+                </span>
+                <span className="w-8 md:w-12 h-[1px] bg-[#D49A35]" />
+              </motion.div>
+
+              <motion.h2
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.3 }}
+                className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-[#F8F1E8] font-normal tracking-tight mb-3 md:mb-4 drop-shadow-md"
+              >
+                Freshly Baked Bread
+              </motion.h2>
+
+              <motion.p
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.45 }}
+                className="font-serif text-sm sm:text-base md:text-xl text-[#EAD8C5]/95 font-light leading-relaxed max-w-xl mx-auto drop-shadow"
+              >
+                Crafted with the finest ingredients, baked fresh daily
+                <br className="hidden sm:inline" /> for a naturally delicious experience.
+              </motion.p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Subtle Cinematic Vignette */}
       <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/75 via-transparent to-brand-dark/40 pointer-events-none z-[2]" />
