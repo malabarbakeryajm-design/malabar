@@ -73,7 +73,16 @@ export default function Header() {
         }`}
       >
         <header className="bg-gradient-to-r from-brand-dark/85 from-[15%] to-brand-cream/95 to-[30%] backdrop-blur-md shadow-lg rounded-full px-5 lg:px-5 h-[64px] flex items-center justify-between lg:gap-8 border border-brand-text/5">
-          <Link href="/" className="flex items-center pl-1 transition-transform hover:scale-105">
+          <Link
+            href="/"
+            onClick={(e) => {
+              if (pathname === "/") {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }
+            }}
+            className="flex items-center pl-1 transition-transform hover:scale-105 cursor-pointer"
+          >
             <div className="relative w-[110px] h-[52px]">
               <Image src="/images/logo-transparent.webp" alt="Malabar Bakery Logo" fill className="object-contain" priority sizes="110px" />
             </div>
