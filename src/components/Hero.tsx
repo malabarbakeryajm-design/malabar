@@ -112,7 +112,7 @@ export default function Hero() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96 }}
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
+            className="absolute inset-0 z-[3] flex flex-col items-center justify-center px-6 pointer-events-none"
           >
             <div className="relative w-[220px] h-[130px] sm:w-[300px] sm:h-[175px] md:w-[380px] md:h-[220px] drop-shadow-[0_10px_28px_rgba(0,0,0,0.85)]">
               <Image
@@ -124,6 +124,15 @@ export default function Hero() {
                 sizes="(max-width: 640px) 220px, (max-width: 768px) 300px, 380px"
               />
             </div>
+
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.35, ease: "easeOut" }}
+              className="mt-2 md:mt-3 text-[11px] sm:text-xs md:text-sm tracking-[0.38em] uppercase text-[#F8F1E8] font-medium drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
+            >
+              TASTE <span className="text-[#E5A93B] mx-1.5">.</span> TRADITION <span className="text-[#E5A93B] mx-1.5">.</span> TRUST
+            </motion.p>
           </motion.div>
         )}
 
@@ -215,7 +224,7 @@ export default function Hero() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96 }}
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
+            className="absolute inset-0 z-[3] flex flex-col items-center justify-center px-6 pointer-events-none"
           >
             <div className="relative w-[220px] h-[130px] sm:w-[300px] sm:h-[175px] md:w-[380px] md:h-[220px] drop-shadow-[0_10px_28px_rgba(0,0,0,0.85)]">
               <Image
@@ -227,6 +236,15 @@ export default function Hero() {
                 sizes="(max-width: 640px) 220px, (max-width: 768px) 300px, 380px"
               />
             </div>
+
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.35, ease: "easeOut" }}
+              className="mt-2 md:mt-3 text-[11px] sm:text-xs md:text-sm tracking-[0.38em] uppercase text-[#F8F1E8] font-medium drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
+            >
+              TASTE <span className="text-[#E5A93B] mx-1.5">.</span> TRADITION <span className="text-[#E5A93B] mx-1.5">.</span> TRUST
+            </motion.p>
           </motion.div>
         )}
 
