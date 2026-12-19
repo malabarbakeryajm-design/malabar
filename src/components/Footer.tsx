@@ -59,7 +59,7 @@ export default function Footer() {
             <li>
               <a href={`https://wa.me/${companyData.whatsapp.replace(/^\+/, '')}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 hover:text-brand-offwhite transition-colors">
                 <MessageCircle size={15} className="text-brand-gold shrink-0" />
-                <span>{companyData.whatsapp.startsWith('+') ? companyData.whatsapp : `+${companyData.whatsapp}`}</span>
+                <span>{companyData.mobile}</span>
               </a>
             </li>
             <li>
