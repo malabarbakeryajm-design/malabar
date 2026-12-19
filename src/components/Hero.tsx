@@ -58,7 +58,7 @@ export default function Hero() {
   const currentIndex = activeIndex % DESKTOP_IMAGES.length;
 
   return (
-    <section className="relative w-full aspect-[3/4] md:aspect-auto md:h-screen md:h-[100dvh] overflow-hidden bg-[#1A110E]">
+    <section className="relative w-full aspect-[3/4] md:aspect-auto md:h-screen md:h-[100dvh] md:pt-[80px] overflow-hidden bg-[#1A110E]">
       {/* Mobile Portrait Hero Slideshow */}
       <div className="block md:hidden relative w-full h-full z-0">
         {MOBILE_IMAGES.map((img, idx) => (
