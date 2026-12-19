@@ -119,23 +119,24 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="flex items-center justify-center gap-3 md:gap-4 mb-3 md:mb-4 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
+                className="flex items-center justify-center gap-3 md:gap-4 mb-4 md:mb-5 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
               >
-                <span className="w-8 md:w-12 h-[1px] bg-[#E5A93B]" />
-                <span className="text-[10px] md:text-xs tracking-[0.26em] uppercase text-[#E5A93B] font-semibold">
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
+                <span className="text-[10px] md:text-xs tracking-[0.34em] uppercase text-[#E5A93B] font-semibold">
                   Every Day We Bake
                 </span>
-                <span className="w-8 md:w-12 h-[1px] bg-[#E5A93B]" />
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
               </motion.div>
 
-              <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-[#FFFDF9] font-medium tracking-tight mb-3 md:mb-4 drop-shadow-[0_4px_20px_rgba(26,17,14,0.98)]">
-                <AnimatedWords text="Authentic Breakfast" baseDelay={0.25} stepDelay={0.12} />
+              <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal tracking-[-0.02em] leading-[1.08] mb-4 md:mb-5 drop-shadow-[0_4px_22px_rgba(26,17,14,0.98)]">
+                <AnimatedWords text="Authentic" className="text-[#FFFDF9]" baseDelay={0.22} stepDelay={0.12} />{" "}
+                <AnimatedWords text="Breakfast." className="italic text-[#E5A93B]" baseDelay={0.36} stepDelay={0.12} />
               </h2>
 
-              <p className="font-serif text-sm sm:text-base md:text-xl text-[#F8F1E8] font-normal leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
+              <p className="font-serif italic text-sm sm:text-base md:text-xl text-[#F8F1E8]/95 font-light tracking-wide leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
                 <AnimatedWords
                   text="Traditional Idly, Dosa, Appam, Idiyappam, Parotta and Chapati crafted fresh every morning."
-                  baseDelay={0.65}
+                  baseDelay={0.6}
                   stepDelay={0.05}
                 />
               </p>
@@ -157,23 +158,105 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="flex items-center justify-center gap-3 md:gap-4 mb-3 md:mb-4 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
+                className="flex items-center justify-center gap-3 md:gap-4 mb-4 md:mb-5 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
               >
-                <span className="w-8 md:w-12 h-[1px] bg-[#E5A93B]" />
-                <span className="text-[10px] md:text-xs tracking-[0.26em] uppercase text-[#E5A93B] font-semibold">
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
+                <span className="text-[10px] md:text-xs tracking-[0.34em] uppercase text-[#E5A93B] font-semibold">
                   Authentic Flavours
                 </span>
-                <span className="w-8 md:w-12 h-[1px] bg-[#E5A93B]" />
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
               </motion.div>
 
-              <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-[#FFFDF9] font-medium tracking-tight mb-3 md:mb-4 drop-shadow-[0_4px_20px_rgba(26,17,14,0.98)]">
-                <AnimatedWords text="Savouries, Cakes & Tea" baseDelay={0.25} stepDelay={0.12} />
+              <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal tracking-[-0.02em] leading-[1.08] mb-4 md:mb-5 drop-shadow-[0_4px_22px_rgba(26,17,14,0.98)]">
+                <AnimatedWords text="Savouries," className="text-[#FFFDF9]" baseDelay={0.22} stepDelay={0.12} />{" "}
+                <AnimatedWords text="Cakes & Tea." className="italic text-[#E5A93B]" baseDelay={0.36} stepDelay={0.12} />
               </h2>
 
-              <p className="font-serif text-sm sm:text-base md:text-xl text-[#F8F1E8] font-normal leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
+              <p className="font-serif italic text-sm sm:text-base md:text-xl text-[#F8F1E8]/95 font-light tracking-wide leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
                 <AnimatedWords
                   text="Crispy samosas, flaky puffs, and freshly baked treats crafted to bring every table together."
-                  baseDelay={0.65}
+                  baseDelay={0.6}
+                  stepDelay={0.05}
+                />
+              </p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Word-by-Word Animated Editorial Text Overlay (No background box) */}
+      <AnimatePresence mode="wait">
+        {currentIndex === 1 && (
+          <motion.div
+            key="slide-2-text"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.5, ease: "easeOut" }}
+            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
+          >
+            <div className="text-center max-w-3xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.1 }}
+                className="flex items-center justify-center gap-3 md:gap-4 mb-4 md:mb-5 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
+              >
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
+                <span className="text-[10px] md:text-xs tracking-[0.34em] uppercase text-[#E5A93B] font-semibold">
+                  Every Day We Bake
+                </span>
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
+              </motion.div>
+
+              <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal tracking-[-0.02em] leading-[1.08] mb-4 md:mb-5 drop-shadow-[0_4px_22px_rgba(26,17,14,0.98)]">
+                <AnimatedWords text="Authentic" className="text-[#FFFDF9]" baseDelay={0.22} stepDelay={0.12} />{" "}
+                <AnimatedWords text="Breakfast." className="italic text-[#E5A93B]" baseDelay={0.36} stepDelay={0.12} />
+              </h2>
+
+              <p className="font-serif italic text-sm sm:text-base md:text-xl text-[#F8F1E8]/95 font-light tracking-wide leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
+                <AnimatedWords
+                  text="Traditional Idly, Dosa, Appam, Idiyappam, Parotta and Chapati crafted fresh every morning."
+                  baseDelay={0.6}
+                  stepDelay={0.05}
+                />
+              </p>
+            </div>
+          </motion.div>
+        )}
+
+        {currentIndex === 2 && (
+          <motion.div
+            key="slide-3-text"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.5, ease: "easeOut" }}
+            className="absolute inset-0 z-[3] flex items-center justify-center px-6 pointer-events-none"
+          >
+            <div className="text-center max-w-3xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.1 }}
+                className="flex items-center justify-center gap-3 md:gap-4 mb-4 md:mb-5 drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)]"
+              >
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-r from-transparent to-[#E5A93B]" />
+                <span className="text-[10px] md:text-xs tracking-[0.34em] uppercase text-[#E5A93B] font-semibold">
+                  Authentic Flavours
+                </span>
+                <span className="w-8 md:w-14 h-[1px] bg-gradient-to-l from-transparent to-[#E5A93B]" />
+              </motion.div>
+
+              <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal tracking-[-0.02em] leading-[1.08] mb-4 md:mb-5 drop-shadow-[0_4px_22px_rgba(26,17,14,0.98)]">
+                <AnimatedWords text="Savouries," className="text-[#FFFDF9]" baseDelay={0.22} stepDelay={0.12} />{" "}
+                <AnimatedWords text="Cakes & Tea." className="italic text-[#E5A93B]" baseDelay={0.36} stepDelay={0.12} />
+              </h2>
+
+              <p className="font-serif italic text-sm sm:text-base md:text-xl text-[#F8F1E8]/95 font-light tracking-wide leading-relaxed max-w-xl mx-auto drop-shadow-[0_2px_14px_rgba(26,17,14,0.98)]">
+                <AnimatedWords
+                  text="Crispy samosas, flaky puffs, and freshly baked treats crafted to bring every table together."
+                  baseDelay={0.6}
                   stepDelay={0.05}
                 />
               </p>
