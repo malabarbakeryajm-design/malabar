@@ -6,11 +6,13 @@ import Image from "next/image";
 const DESKTOP_IMAGES = [
   { src: "/images/hero-desktop-1.webp", alt: "Malabar Bakery LLC — Taste. Tradition. Trust." },
   { src: "/images/hero-desktop-2.webp", alt: "Malabar Bakery — Authentic South Indian Breakfast" },
+  { src: "/images/hero-desktop-3.webp", alt: "Malabar Bakery — Signature Savouries, Cakes & Tea" },
 ];
 
 const MOBILE_IMAGES = [
   { src: "/images/hero-mobile-1.webp", alt: "Malabar Bakery LLC — Taste. Tradition. Trust." },
   { src: "/images/hero-mobile-2.webp", alt: "Malabar Bakery — Authentic South Indian Breakfast" },
+  { src: "/images/hero-mobile-3.webp", alt: "Malabar Bakery — Signature Savouries, Cakes & Tea" },
 ];
 
 export default function Hero() {
