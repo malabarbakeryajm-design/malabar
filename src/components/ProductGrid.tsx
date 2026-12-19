@@ -4,8 +4,10 @@ import { ArrowRight } from "lucide-react";
 import { categories } from "@/data/categories";
 
 export default function ProductGrid() {
-  // Take only the first 3 categories for the homepage that are not "all"
-  const displayCategories = categories.filter(c => c.id !== "all").slice(0, 3);
+  const featuredIds = ["buns", "breads", "cakes"];
+  const displayCategories = featuredIds
+    .map(id => categories.find(c => c.id === id))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c));
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
