@@ -129,9 +129,9 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35, ease: "easeOut" }}
-              className="mt-2 md:mt-3 text-[11px] sm:text-xs md:text-sm tracking-[0.38em] uppercase text-[#F8F1E8] font-medium drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
+              className="mt-2 md:mt-3 font-serif text-xs sm:text-sm md:text-base tracking-[0.38em] uppercase text-[#EAD8C5] font-normal drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
             >
-              TASTE <span className="text-[#E5A93B] mx-1.5">.</span> TRADITION <span className="text-[#E5A93B] mx-1.5">.</span> TRUST
+              TASTE . TRADITION . TRUST
             </motion.p>
           </motion.div>
         )}
@@ -241,9 +241,9 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35, ease: "easeOut" }}
-              className="mt-2 md:mt-3 text-[11px] sm:text-xs md:text-sm tracking-[0.38em] uppercase text-[#F8F1E8] font-medium drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
+              className="mt-2 md:mt-3 font-serif text-xs sm:text-sm md:text-base tracking-[0.38em] uppercase text-[#EAD8C5] font-normal drop-shadow-[0_2px_10px_rgba(26,17,14,0.95)] text-center"
             >
-              TASTE <span className="text-[#E5A93B] mx-1.5">.</span> TRADITION <span className="text-[#E5A93B] mx-1.5">.</span> TRUST
+              TASTE . TRADITION . TRUST
             </motion.p>
           </motion.div>
         )}
