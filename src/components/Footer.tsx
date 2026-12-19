@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { MapPin, Phone, Smartphone, MessageCircle, Mail } from "lucide-react";
 import { companyData } from "@/data/company";
 
 export default function Footer() {
@@ -39,11 +40,34 @@ export default function Footer() {
         <div>
           <h4 className="text-xs tracking-widest uppercase text-brand-gold mb-6">Contact</h4>
           <ul className="space-y-3 text-sm text-brand-offwhite/80">
-            <li>{companyData.address}</li>
-            <li><a href={`tel:${companyData.telephone.replace(/\s+/g, '')}`} className="hover:text-brand-offwhite transition-colors">Telephone: {companyData.telephone}</a></li>
-            <li><a href={`tel:${companyData.mobile.replace(/\s+/g, '')}`} className="hover:text-brand-offwhite transition-colors">Mobile: {companyData.mobile}</a></li>
-            <li><a href={`https://wa.me/${companyData.whatsapp.replace(/^\+/, '')}`} target="_blank" rel="noopener noreferrer" className="hover:text-brand-offwhite transition-colors">WhatsApp: {companyData.whatsapp.startsWith('+') ? companyData.whatsapp : `+${companyData.whatsapp}`}</a></li>
-            <li><a href={`mailto:${companyData.email}`} className="hover:text-brand-offwhite transition-colors">Mail: {companyData.email}</a></li>
+            <li className="flex items-center gap-2.5">
+              <MapPin size={15} className="text-brand-gold shrink-0" />
+              <span>{companyData.address}</span>
+            </li>
+            <li>
+              <a href={`tel:${companyData.telephone.replace(/\s+/g, '')}`} className="flex items-center gap-2.5 hover:text-brand-offwhite transition-colors">
+                <Phone size={15} className="text-brand-gold shrink-0" />
+                <span>{companyData.telephone}</span>
+              </a>
+            </li>
+            <li>
+              <a href={`tel:${companyData.mobile.replace(/\s+/g, '')}`} className="flex items-center gap-2.5 hover:text-brand-offwhite transition-colors">
+                <Smartphone size={15} className="text-brand-gold shrink-0" />
+                <span>{companyData.mobile}</span>
+              </a>
+            </li>
+            <li>
+              <a href={`https://wa.me/${companyData.whatsapp.replace(/^\+/, '')}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 hover:text-brand-offwhite transition-colors">
+                <MessageCircle size={15} className="text-brand-gold shrink-0" />
+                <span>{companyData.whatsapp.startsWith('+') ? companyData.whatsapp : `+${companyData.whatsapp}`}</span>
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${companyData.email}`} className="flex items-center gap-2.5 hover:text-brand-offwhite transition-colors">
+                <Mail size={15} className="text-brand-gold shrink-0" />
+                <span>{companyData.email}</span>
+              </a>
+            </li>
           </ul>
         </div>
 
